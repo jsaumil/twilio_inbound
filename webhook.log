@@ -1,0 +1,115 @@
+2025-08-04 15:36:13,055 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 15:36:13,060 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-04 15:36:13,125 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:36:20,519 - WARNING -  * Debugger is active!
+2025-08-04 15:36:20,524 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:39:01,066 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:01,079 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:04,670 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:39:12,981 - WARNING -  * Debugger is active!
+2025-08-04 15:39:12,985 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:39:15,470 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:15,470 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:18,667 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:39:25,784 - WARNING -  * Debugger is active!
+2025-08-04 15:39:25,790 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:39:33,551 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:33,554 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:33,591 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:39:36,551 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:39:44,749 - WARNING -  * Debugger is active!
+2025-08-04 15:39:44,761 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:40:58,384 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:01,862 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:41:09,680 - WARNING -  * Debugger is active!
+2025-08-04 15:41:09,684 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:41:24,173 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:24,174 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:27,721 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:41:37,292 - WARNING -  * Debugger is active!
+2025-08-04 15:41:37,299 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:41:40,409 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:42,965 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:41:52,199 - WARNING -  * Debugger is active!
+2025-08-04 15:41:52,204 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:41:58,919 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:58,923 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:41:58,925 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:42:02,073 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:42:10,220 - WARNING -  * Debugger is active!
+2025-08-04 15:42:10,225 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:42:22,300 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:42:22,300 - INFO -  * Detected change in 'E:\\twilio_inbound\\utils\\store.py', reloading
+2025-08-04 15:42:24,999 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 15:42:33,688 - WARNING -  * Debugger is active!
+2025-08-04 15:42:33,696 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 15:42:35,862 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:42:35,865 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 15:42:36,473 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\selectors.py', reloading
+2025-08-04 15:42:39,263 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 16:40:12,562 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on http://127.0.0.1:5000
+2025-08-04 16:40:12,585 - INFO - [33mPress CTRL+C to quit[0m
+2025-08-04 16:40:12,652 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 16:40:15,247 - WARNING -  * Debugger is active!
+2025-08-04 16:40:15,255 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 16:40:27,474 - INFO - 127.0.0.1 - - [04/Aug/2025 16:40:27] "POST /voice HTTP/1.1" 200 -
+2025-08-04 16:40:31,140 - INFO - 127.0.0.1 - - [04/Aug/2025 16:40:31] "POST /ask_number HTTP/1.1" 200 -
+2025-08-04 16:40:42,500 - INFO - User input phone number: No.
+2025-08-04 16:40:42,946 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised Unauthenticated: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project..
+2025-08-04 16:40:45,244 - INFO - 127.0.0.1 - - [04/Aug/2025 16:40:45] "POST /respone_about_number HTTP/1.1" 200 -
+2025-08-04 16:40:50,188 - INFO - 127.0.0.1 - - [04/Aug/2025 16:40:50] "POST /ask_name HTTP/1.1" 200 -
+2025-08-04 16:40:58,727 - INFO - 127.0.0.1 - - [04/Aug/2025 16:40:58] "POST /collect_name HTTP/1.1" 200 -
+2025-08-04 16:42:03,000 - INFO - 127.0.0.1 - - [04/Aug/2025 16:42:03] "POST /voice HTTP/1.1" 200 -
+2025-08-04 16:42:06,080 - INFO - 127.0.0.1 - - [04/Aug/2025 16:42:06] "POST /ask_number HTTP/1.1" 200 -
+2025-08-04 16:42:57,417 - INFO - 127.0.0.1 - - [04/Aug/2025 16:42:57] "POST /voice HTTP/1.1" 200 -
+2025-08-04 16:43:01,067 - INFO - 127.0.0.1 - - [04/Aug/2025 16:43:01] "POST /ask_number HTTP/1.1" 200 -
+2025-08-04 16:43:13,959 - INFO - User input phone number: No, no.
+2025-08-04 16:43:14,235 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised Unauthenticated: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project..
+2025-08-04 16:43:16,547 - INFO - 127.0.0.1 - - [04/Aug/2025 16:43:16] "POST /respone_about_number HTTP/1.1" 200 -
+2025-08-04 16:43:21,411 - INFO - 127.0.0.1 - - [04/Aug/2025 16:43:21] "POST /ask_name HTTP/1.1" 200 -
+2025-08-04 16:43:32,983 - INFO - 127.0.0.1 - - [04/Aug/2025 16:43:32] "POST /collect_name HTTP/1.1" 200 -
+2025-08-04 16:43:36,417 - INFO - 127.0.0.1 - - [04/Aug/2025 16:43:36] "[33mPOST /complaint HTTP/1.1[0m" 404 -
+2025-08-04 16:44:17,148 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 16:44:17,438 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 16:44:20,123 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 16:44:23,273 - WARNING -  * Debugger is active!
+2025-08-04 16:44:23,284 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 16:45:43,353 - INFO - 127.0.0.1 - - [04/Aug/2025 16:45:43] "POST /voice HTTP/1.1" 200 -
+2025-08-04 16:45:46,942 - INFO - 127.0.0.1 - - [04/Aug/2025 16:45:46] "POST /ask_number HTTP/1.1" 200 -
+2025-08-04 16:45:58,743 - INFO - User input phone number: No.
+2025-08-04 16:45:59,179 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised Unauthenticated: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project..
+2025-08-04 16:46:01,473 - INFO - 127.0.0.1 - - [04/Aug/2025 16:46:01] "POST /respone_about_number HTTP/1.1" 200 -
+2025-08-04 16:46:06,385 - INFO - 127.0.0.1 - - [04/Aug/2025 16:46:06] "POST /ask_name HTTP/1.1" 200 -
+2025-08-04 16:46:17,427 - INFO - 127.0.0.1 - - [04/Aug/2025 16:46:17] "POST /collect_name HTTP/1.1" 200 -
+2025-08-04 16:46:20,801 - INFO - 127.0.0.1 - - [04/Aug/2025 16:46:20] "POST /get-complaint HTTP/1.1" 200 -
+2025-08-04 16:46:33,016 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\logging\\__init__.py', reloading
+2025-08-04 16:46:33,037 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\encodings\\cp1252.py', reloading
+2025-08-04 16:46:33,038 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\site-packages\\flask\\app.py', reloading
+2025-08-04 16:46:33,038 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\site-packages\\werkzeug\\debug\\__init__.py', reloading
+2025-08-04 16:46:33,039 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\site-packages\\werkzeug\\serving.py', reloading
+2025-08-04 16:46:33,040 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\http\\server.py', reloading
+2025-08-04 16:46:33,040 - INFO - 127.0.0.1 - - [04/Aug/2025 16:46:33] "POST /store-complaint HTTP/1.1" 200 -
+2025-08-04 16:46:33,040 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\socketserver.py', reloading
+2025-08-04 16:46:33,044 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\threading.py', reloading
+2025-08-04 16:46:35,735 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 16:46:38,584 - WARNING -  * Debugger is active!
+2025-08-04 16:46:38,591 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 17:24:48,052 - INFO -  * Detected change in 'C:\\Users\\saumi\\anaconda3\\envs\\langchain-llama\\Lib\\site-packages\\langchain_core\\__init__.py', reloading
+2025-08-04 17:24:51,753 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 17:24:57,062 - WARNING -  * Debugger is active!
+2025-08-04 17:24:57,069 - INFO -  * Debugger PIN: 126-446-923
+2025-08-04 17:44:20,079 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:20] "POST /voice HTTP/1.1" 200 -
+2025-08-04 17:44:23,710 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:23] "POST /ask_number HTTP/1.1" 200 -
+2025-08-04 17:44:36,524 - INFO - User input phone number: Yes.
+2025-08-04 17:44:37,148 - WARNING - Retrying langchain_google_genai.chat_models._chat_with_retry.<locals>._chat_with_retry in 2.0 seconds as it raised Unauthenticated: 401 Request had invalid authentication credentials. Expected OAuth 2 access token, login cookie or other valid authentication credential. See https://developers.google.com/identity/sign-in/web/devconsole-project..
+2025-08-04 17:44:39,563 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:39] "POST /respone_about_number HTTP/1.1" 200 -
+2025-08-04 17:44:44,560 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:44] "POST /ask_name HTTP/1.1" 200 -
+2025-08-04 17:44:55,875 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:55] "POST /collect_name HTTP/1.1" 200 -
+2025-08-04 17:44:59,216 - INFO - 127.0.0.1 - - [04/Aug/2025 17:44:59] "POST /get-complaint HTTP/1.1" 200 -
+2025-08-04 17:45:12,186 - INFO -  * Detected change in 'E:\\twilio_inbound\\main.py', reloading
+2025-08-04 17:45:12,201 - INFO - 127.0.0.1 - - [04/Aug/2025 17:45:12] "POST /store-complaint HTTP/1.1" 200 -
+2025-08-04 17:45:14,990 - INFO -  * Restarting with watchdog (windowsapi)
+2025-08-04 17:45:18,054 - WARNING -  * Debugger is active!
+2025-08-04 17:45:18,060 - INFO -  * Debugger PIN: 126-446-923
